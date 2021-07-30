@@ -1,2 +1,2 @@
-[[テスト]]
-[manager/テスト](/manager/テスト.md)
+* [[テスト]]
+* [manager/テスト](/ryosms/sandbox/wiki/manager/テスト.md)
